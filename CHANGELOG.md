@@ -1,0 +1,15 @@
+# Changelog
+
+All notable changes to this package are documented in this file.
+
+## v0.1.0 - 2026-12-04
+
+### Added
+
+- JSON (`lang/<locale>.json`) and nested grouped (`lang/<locale>/<group>.json`) translation loading with multi-source overrides.
+- `Translator` core with `Get`, `Choice`, `Has`, `Locales`, placeholder replacements (`:key`, `:Key`, `:KEY`) with `unicode.TurkishCase` for Turkish and Azerbaijani values, and full Laravel `MessageSelector` pluralization rules.
+- Context API: `WithLocale`, `Locale`, `Get`, and `Choice`.
+- `Middleware` for automatic locale detection (session → `Accept-Language` → default) and `Remember` to persist a locale in the session.
+- View template functions `{{ __ }}` and `{{ trans_choice }}`.
+- Validation message translation via `lang.Field` (preserving `Implicit`, `Bail`, `ResolveField`, `UnwrapRules`, and `EachRule`) and `lang.Messages()`.
+- Embedded validation translations for 129 languages derived from Laravel-Lang, with `go generate ./...` generator and `lang:publish` console command.

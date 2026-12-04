@@ -1,0 +1,4 @@
+.DS_Store
+/workbench/workbench
+/workbench/storage/
+*.sqlite
