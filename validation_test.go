@@ -276,3 +276,49 @@ func (f uploadFile) Size() int64                { return f.size }
 func (uploadFile) ContentType() string          { return "text/plain" }
 func (uploadFile) Extension() string            { return "txt" }
 func (uploadFile) Open() (io.ReadCloser, error) { return io.NopCloser(strings.NewReader("")), nil }
+
+func TestValidationAttributeNames(t *testing.T) {
+	client := newApp(t, lang.Options{
+		Locale: "tr",
+		Files: fstest.MapFS{
+			"tr/validation.json": {Data: []byte(`{"attributes": {"email": "e-posta adresi", "first_name": "isim", "tags.*": "etiket"}}`)},
+		},
+	})
+	ctx := client.Context()
+
+	type form struct {
+		Email     string   `json:"email"`
+		FirstName string   `json:"first_name"`
+		Nickname  string   `json:"nickname"`
+		Labeled   string   `json:"labeled"`
+		Custom    string   `json:"custom"`
+		Tags      []string `json:"tags"`
+	}
+	f := form{Tags: []string{"ok", ""}}
+	errs, err := validation.Validate(ctx, &f,
+		lang.Field(&f.Email, rule.Required),
+		lang.Field(&f.FirstName, rule.Required),
+		lang.Field(&f.Nickname, rule.Required),
+		lang.Field(&f.Labeled, rule.Required).Label("takma ad"),
+		lang.Field(&f.Custom, rule.Required.Message(":Attribute boş olamaz.")),
+		lang.Field(&f.Tags, rule.Each(rule.Required)),
+	)
+	if err != nil {
+		t.Fatalf("Validate failed: %v", err)
+	}
+
+	for path, want := range map[string]string{
+		"email":      "E-posta adresi mutlaka gereklidir.",
+		"first_name": "İsim mutlaka gereklidir.",
+		"nickname":   "Nickname mutlaka gereklidir.",
+		"labeled":    "Takma ad mutlaka gereklidir.",
+		"tags.1":     "Etiket mutlaka gereklidir.",
+	} {
+		if got := errs.Messages(path); len(got) != 1 || got[0] != want {
+			t.Errorf("%s = %q, want [%q]", path, got, want)
+		}
+	}
+	if got := errs.Messages("custom"); len(got) != 1 || got[0] != "Custom boş olamaz." {
+		t.Errorf("custom = %q, want [\"Custom boş olamaz.\"]", got)
+	}
+}

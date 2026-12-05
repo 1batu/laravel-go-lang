@@ -3,6 +3,9 @@ package lang
 import (
 	"context"
 	"errors"
+	"maps"
+	"strconv"
+	"strings"
 
 	"go.laravel.com/validation"
 	"go.laravel.com/validation/rule"
@@ -154,24 +157,81 @@ func (w translatedRule) ResolveField(resolve func(ptr any) string) validation.Ru
 
 func translateFailure(ctx context.Context, field validation.Field, err error) error {
 	var failure *validation.Failure
-	if !errors.As(err, &failure) || failure.Message != "" {
+	if !errors.As(err, &failure) {
 		return err
 	}
 
-	msgs := Messages()
-	kindKey := kindMessageKey(field.Kind())
-	if text, ok := msgs.Message(ctx, failure.Rule+"."+kindKey); ok {
-		copied := *failure
-		copied.Message = text
-		return &copied
+	copied := *failure
+	if copied.Message == "" {
+		msgs := Messages()
+		if text, ok := msgs.Message(ctx, failure.Rule+"."+kindMessageKey(field.Kind())); ok {
+			copied.Message = text
+		} else if text, ok := msgs.Message(ctx, failure.Rule); ok {
+			copied.Message = text
+		}
 	}
-	if text, ok := msgs.Message(ctx, failure.Rule); ok {
-		copied := *failure
-		copied.Message = text
-		return &copied
+	if label, ok := attributeName(ctx, field); ok {
+		copied.Replace = maps.Clone(failure.Replace)
+		if copied.Replace == nil {
+			copied.Replace = map[string]string{}
+		}
+		turkic := isTurkicLocale(Locale(ctx))
+		copied.Replace["attribute"], copied.Replace["Attribute"], copied.Replace["ATTRIBUTE"] = label, ucfirst(label, turkic), toUpper(label, turkic)
+	}
+	if copied.Message == failure.Message && copied.Replace == nil {
+		return err
 	}
 
-	return err
+	return &copied
+}
+
+// attributeName returns the field's name from "validation.attributes", as
+// Laravel does: the exact path first, then the path with list indexes as "*"
+// (such as "items.*.name"). A label set with .Label(...) wins, like Laravel's
+// custom attributes.
+func attributeName(ctx context.Context, field validation.Field) (string, bool) {
+	if field.Label() != defaultLabel(field.Path) {
+		return "", false
+	}
+	l := From(ctx)
+	if line, _, ok := l.translator.lookup(Locale(ctx), "validation.attributes."+field.Path); ok {
+		return line, true
+	}
+	segments := strings.Split(field.Path, ".")
+	for i, segment := range segments {
+		if _, err := strconv.ParseUint(segment, 10, 64); err == nil {
+			segments[i] = "*"
+		}
+	}
+	if wildcard := strings.Join(segments, "."); wildcard != field.Path {
+		if line, _, ok := l.translator.lookup(Locale(ctx), "validation.attributes."+wildcard); ok {
+			return line, true
+		}
+	}
+
+	return "", false
+}
+
+// defaultLabel mirrors the framework's label for a field with no .Label(...):
+// the path in lowercase words, or the path as it is inside a list.
+func defaultLabel(path string) string {
+	for segment := range strings.SplitSeq(path, ".") {
+		if _, err := strconv.ParseUint(segment, 10, 64); err == nil {
+			return path
+		}
+	}
+	var label strings.Builder
+	for i, r := range path {
+		if i > 0 && 'A' <= r && r <= 'Z' {
+			label.WriteByte(' ')
+		}
+		if r == '_' {
+			r = ' '
+		}
+		label.WriteRune(r)
+	}
+
+	return strings.ToLower(label.String())
 }
 
 func kindMessageKey(k validation.Kind) string {

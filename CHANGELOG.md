@@ -2,6 +2,12 @@
 
 All notable changes to this package are documented in this file.
 
+## v0.2.0 - 2026-12-06
+
+### Added
+
+- Translated attribute names in validation messages from the `attributes` key of `validation.json`, with `*` for list items. A `.Label(...)` still takes priority.
+
 ## v0.1.0 - 2026-12-04
 
 ### Added

@@ -216,11 +216,20 @@ func (f *StoreUser) Rules() validation.Rules {
 
 `lang.Field` preserves all framework rule behaviors (`Implicit`, `Bail`, `ResolveField`, `rule.When`, and `rule.Each`). Any explicit `.Message(...)` chained onto a rule still takes priority over translated defaults.
 
-> **Note:** Once `laravel/go-framework#432` is released (not yet in `go.laravel.com` v0.2.0), you will be able to enable translated validation messages globally without replacing `rule.Field`:
->
-> ```go
-> ValidationMessages: lang.Messages(),
-> ```
+### Attribute names
+
+Name your fields in the `attributes` key of a locale's `validation.json`, as in Laravel. A list path may use `*`:
+
+```json
+{
+	"attributes": {
+		"email": "e-posta adresi",
+		"tags.*": "etiket"
+	}
+}
+```
+
+With this file, a missing email reads "E-posta adresi mutlaka gereklidir." instead of "Email mutlaka gereklidir.". A label set with `.Label(...)` takes priority over the translation.
 
 ## Publishing translations
 
