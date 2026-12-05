@@ -1,6 +1,8 @@
 package lang_test
 
 import (
+	"context"
+	"io"
 	"strings"
 	"testing"
 	"testing/fstest"
@@ -151,3 +153,126 @@ func TestEmbeddedTranslationsAndAppOverride(t *testing.T) {
 		t.Errorf("overridden tr/validation.json = %q, want [\"ÖZEL email zorunlu.\"]", msgs)
 	}
 }
+
+func TestValidationKindKeysWrappersAndImplicit(t *testing.T) {
+	client := newApp(t, lang.Options{}, laraveltest.Env(map[string]string{
+		"APP_LOCALE": "tr",
+	}))
+	ctx := client.Context()
+
+	t.Run("min messages follow numeric, array, file, and string kinds", func(t *testing.T) {
+		type form struct {
+			Count      int        `json:"count"`
+			Tags       []string   `json:"tags"`
+			Attachment uploadFile `json:"attachment"`
+			Note       string     `json:"note"`
+		}
+		f := form{
+			Count:      1,
+			Tags:       []string{"one"},
+			Attachment: uploadFile{size: 100},
+			Note:       "ab",
+		}
+
+		errs, err := validation.Validate(ctx, &f,
+			lang.Field(&f.Count, rule.Min(5)),
+			lang.Field(&f.Tags, rule.Min(3)),
+			lang.Field(&f.Attachment, rule.Min(1)),
+			lang.Field(&f.Note, rule.Min(5)),
+		)
+		if err != nil {
+			t.Fatalf("Validate failed: %v", err)
+		}
+
+		assertMessage := func(field, want string) {
+			t.Helper()
+			if msgs := errs.Messages(field); len(msgs) != 1 || msgs[0] != want {
+				t.Errorf("%s = %q, want [%q]", field, msgs, want)
+			}
+		}
+		assertMessage("count", "Count en az 5 olmalıdır.")
+		assertMessage("tags", "Tags en az 3 öge içermelidir.")
+		assertMessage("attachment", "Attachment en az 1 kilobayt olmalıdır.")
+		assertMessage("note", "Note en az 5 karakter olmalıdır.")
+	})
+
+	t.Run("joined password failures are each translated", func(t *testing.T) {
+		type form struct {
+			Password string `json:"password"`
+		}
+		f := form{Password: "abc"}
+		errs, err := validation.Validate(ctx, &f,
+			lang.Field(&f.Password, rule.Password.Min(8).Letters().Numbers()),
+		)
+		if err != nil {
+			t.Fatalf("Validate failed: %v", err)
+		}
+
+		msgs := errs.Messages("password")
+		if len(msgs) != 2 {
+			t.Fatalf("password messages = %q, want 2 translated failures", msgs)
+		}
+		if !strings.Contains(msgs[0], "en az 8 karakter") || !strings.Contains(msgs[1], "en az bir sayı") {
+			t.Errorf("password messages = %q, want Turkish min and number failures", msgs)
+		}
+	})
+
+	t.Run("conditional group Validate panics outside validation.For", func(t *testing.T) {
+		type form struct {
+			Name string `json:"name"`
+		}
+		f := form{}
+		_, rules, _, _ := lang.Field(&f.Name, rule.When(true, rule.Required)).FieldSpec()
+		if len(rules) != 1 {
+			t.Fatalf("wrapped rules = %d, want 1", len(rules))
+		}
+
+		defer func() {
+			recovered := recover()
+			if recovered == nil {
+				t.Fatal("expected conditional rule group Validate to panic")
+			}
+			msg, ok := recovered.(string)
+			if !ok || !strings.Contains(msg, "conditional rule group must be used inside validation.For") {
+				t.Errorf("panic = %v, want the conditional rule group panic", recovered)
+			}
+		}()
+		_ = rules[0].Validate(ctx, validation.Field{Path: "name"})
+	})
+
+	t.Run("rules without Implicit are skipped when the field is blank", func(t *testing.T) {
+		type form struct {
+			Blank  string `json:"blank"`
+			Filled string `json:"filled"`
+		}
+		f := form{Filled: "dolu"}
+		check := rule.Func(func(context.Context, validation.Field) error {
+			return &validation.Failure{Rule: "required"}
+		})
+
+		errs, err := validation.Validate(ctx, &f,
+			lang.Field(&f.Blank, check),
+			lang.Field(&f.Filled, check),
+		)
+		if err != nil {
+			t.Fatalf("Validate failed: %v", err)
+		}
+		if msgs := errs.Messages("blank"); len(msgs) != 0 {
+			t.Errorf("blank messages = %q, want none (rule is not implicit)", msgs)
+		}
+		if msgs := errs.Messages("filled"); len(msgs) != 1 || msgs[0] != "Filled mutlaka gereklidir." {
+			t.Errorf("filled = %q, want translated required message", msgs)
+		}
+	})
+}
+
+// uploadFile is a concrete uploaded file so size rules measure it in kilobytes.
+type uploadFile struct {
+	size int64
+}
+
+func (uploadFile) Name() string                 { return "notes.txt" }
+func (f uploadFile) Size() int64                { return f.size }
+func (uploadFile) ContentType() string          { return "text/plain" }
+func (uploadFile) Extension() string            { return "txt" }
+func (uploadFile) Open() (io.ReadCloser, error) { return io.NopCloser(strings.NewReader("")), nil }

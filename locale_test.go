@@ -75,6 +75,38 @@ func TestMiddlewareAndRemember(t *testing.T) {
 			AssertSee("tr:Hoş geldiniz")
 	})
 
+	t.Run("broken q values and q=0 are ignored, spaced q is kept", func(t *testing.T) {
+		client.NewBrowser().
+			WithHeader("Accept-Language", "de;q=bogus, tr;q=0.8").
+			Get("/welcome").
+			AssertOK().
+			AssertSee("tr:Hoş geldiniz")
+
+		client.NewBrowser().
+			WithHeader("Accept-Language", "de;q=1.5, tr;q=-0.2, en").
+			Get("/welcome").
+			AssertOK().
+			AssertSee("en:Welcome")
+
+		client.NewBrowser().
+			WithHeader("Accept-Language", "de;q=0, tr;q=0.0, en;q=0.2").
+			Get("/welcome").
+			AssertOK().
+			AssertSee("en:Welcome")
+
+		client.NewBrowser().
+			WithHeader("Accept-Language", "tr; q=0.4 , de; q = 0.9").
+			Get("/welcome").
+			AssertOK().
+			AssertSee("de:Willkommen")
+
+		client.NewBrowser().
+			WithHeader("Accept-Language", "de;charset=utf-8, tr;q=0.4").
+			Get("/welcome").
+			AssertOK().
+			AssertSee("de:Willkommen")
+	})
+
 	t.Run("unsupported Accept-Language falls back to default", func(t *testing.T) {
 		client.NewBrowser().
 			WithHeader("Accept-Language", "xx-YY,zz;q=0.8").

@@ -65,4 +65,10 @@ func TestLangPublishCommand(t *testing.T) {
 		client.Command("lang:publish").
 			AssertFailed()
 	})
+
+	t.Run("help prints the command description", func(t *testing.T) {
+		client.Command("help lang:publish").
+			AssertSuccessful().
+			AssertOutputContains("Publish embedded translation files to the application's lang directory")
+	})
 }
