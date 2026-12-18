@@ -7,7 +7,7 @@ Localization for [Laravel for Go](https://go.laravel.com): JSON and grouped tran
 ## Requirements
 
 - Go 1.27+
-- `go.laravel.com` v0.2
+- `go.laravel.com` v0.4
 
 ## Installation
 

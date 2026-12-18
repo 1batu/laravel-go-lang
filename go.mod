@@ -2,7 +2,7 @@ module github.com/1batu/laravel-go-lang
 
 go 1.27
 
-require go.laravel.com v0.3.0
+require go.laravel.com v0.4.0
 
 require (
 	github.com/cenkalti/backoff/v5 v5.0.3 // indirect
