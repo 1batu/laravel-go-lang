@@ -2,6 +2,21 @@
 
 All notable changes to this package are documented in this file.
 
+## v0.3.0 - 2026-12-23
+
+### Changed
+
+- Upgrade `go.laravel.com` to `v0.5.0`.
+- Switch embedded translations to flat `translations/<locale>.json` files keyed by English framework messages (including validation, authentication, password reset, and pagination strings).
+
+### Removed
+
+- Remove the standalone translation engine (`Options`, `Config`, `Translator`, `From`, `Get`, `Choice`, `WithLocale`, `Locale`, `Middleware`, `Remember`, `Field`, `Messages`, `ValidationMessages`, template functions, and `lang:publish` command) in favor of `go.laravel.com` v0.5.0 built-in localization. `New()` now takes no arguments and returns `Lang`.
+
+### Fixed
+
+- Fix application startup failure when using `v0.2.2` with `go.laravel.com` `v0.5.0`.
+
 ## v0.2.2 - 2026-12-18
 
 ### Changed

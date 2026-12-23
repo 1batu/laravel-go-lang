@@ -1,5 +1,5 @@
-// Command gen generates embedded validation translation files in translations/
-// from go.laravel.com's validation messages and Laravel-Lang's mona repository.
+// Command gen generates embedded translation files in translations/ from
+// go.laravel.com's framework messages and Laravel-Lang's mona repository.
 package main
 
 import (
@@ -42,11 +42,35 @@ func run() error {
 		return err
 	}
 
-	frameworkMsgs, err := parseFrameworkMessages(filepath.Join(modDir, "validation", "messages.go"))
+	validationPath := filepath.Join(modDir, "internal", "messages", "validation.go")
+	messagesPath := filepath.Join(modDir, "internal", "messages", "messages.go")
+
+	validationMsgs, err := parseMessages(validationPath, "Validation")
 	if err != nil {
 		return err
 	}
-	fmt.Printf("Parsed %d English validation keys from %s\n", len(frameworkMsgs), modDir)
+	textMsgs, err := parseMessages(messagesPath, "Texts")
+	if err != nil {
+		return err
+	}
+	pluralMsgs, err := parseMessages(messagesPath, "Plurals")
+	if err != nil {
+		return err
+	}
+
+	seen := make(map[string]struct{}, len(validationMsgs)+len(textMsgs)+len(pluralMsgs))
+	var englishTexts []string
+	for _, list := range [][]string{validationMsgs, textMsgs, pluralMsgs} {
+		for _, text := range list {
+			if _, ok := seen[text]; ok {
+				continue
+			}
+			seen[text] = struct{}{}
+			englishTexts = append(englishTexts, text)
+		}
+	}
+	slices.Sort(englishTexts)
+	fmt.Printf("Parsed %d unique English messages from %s\n", len(englishTexts), modDir)
 
 	client := &http.Client{Timeout: 30 * time.Second}
 	locales, err := fetchMonaLocales(client)
@@ -55,17 +79,14 @@ func run() error {
 	}
 	fmt.Printf("Found %d locales in Laravel-Lang/mona\n", len(locales))
 
-	if err := os.RemoveAll("translations"); err != nil {
-		return fmt.Errorf("clearing translations/: %w", err)
-	}
+	all := make(map[string]map[string]string, len(locales)+1)
 
-	counts := make(map[string]int, len(locales)+1)
-
-	// Always generate English directly from go.laravel.com's messages.
-	if err := writeLocaleFile("en", frameworkMsgs); err != nil {
-		return err
+	// Map English to itself so APP_LOCALE=en does not fall back to APP_FALLBACK_LOCALE.
+	enLines := make(map[string]string, len(englishTexts))
+	for _, text := range englishTexts {
+		enLines[text] = text
 	}
-	counts["en"] = len(frameworkMsgs)
+	all["en"] = enLines
 
 	for _, locale := range locales {
 		if locale == "en" {
@@ -77,28 +98,32 @@ func run() error {
 			return fmt.Errorf("locale %s: %w", locale, err)
 		}
 
-		translated := make(map[string]string, len(frameworkMsgs))
-		for key, english := range frameworkMsgs {
+		translated := make(map[string]string, len(englishTexts))
+		for _, english := range englishTexts {
 			if text, ok := monaMap[english]; ok && text != "" {
-				translated[key] = text
+				translated[english] = text
 			}
 		}
 		if len(translated) == 0 {
 			continue
 		}
-
-		if err := writeLocaleFile(locale, translated); err != nil {
-			return err
-		}
-		counts[locale] = len(translated)
+		all[locale] = translated
 	}
 
-	written := slices.Sorted(maps.Keys(counts))
-	minCount, maxCount := len(frameworkMsgs), 0
+	if err := os.RemoveAll("translations"); err != nil {
+		return fmt.Errorf("clearing translations/: %w", err)
+	}
+
+	written := slices.Sorted(maps.Keys(all))
+	minCount, maxCount := len(englishTexts)+1, 0
 	minLocale, maxLocale := "", ""
 	for _, loc := range written {
-		n := counts[loc]
-		fmt.Printf("  %-12s %d keys\n", loc, n)
+		lines := all[loc]
+		if err := writeLocaleFile(loc, lines); err != nil {
+			return err
+		}
+		n := len(lines)
+		fmt.Printf("  %-12s %d messages\n", loc, n)
 		if n < minCount {
 			minCount = n
 			minLocale = loc
@@ -110,7 +135,7 @@ func run() error {
 	}
 
 	fmt.Printf("\nGenerated %d locales (min: %s=%d, max: %s=%d, framework total: %d)\n",
-		len(written), minLocale, minCount, maxLocale, maxCount, len(frameworkMsgs))
+		len(written), minLocale, minCount, maxLocale, maxCount, len(englishTexts))
 
 	return nil
 }
@@ -133,14 +158,15 @@ func frameworkModuleDir() (string, error) {
 	return mod.Dir, nil
 }
 
-func parseFrameworkMessages(filePath string) (map[string]string, error) {
+func parseMessages(filePath, varName string) ([]string, error) {
 	fset := token.NewFileSet()
 	file, err := parser.ParseFile(fset, filePath, nil, 0)
 	if err != nil {
 		return nil, fmt.Errorf("parsing %s: %w", filePath, err)
 	}
 
-	result := map[string]string{}
+	found := false
+	var result []string
 	for _, decl := range file.Decls {
 		genDecl, ok := decl.(*ast.GenDecl)
 		if !ok || genDecl.Tok != token.VAR {
@@ -152,39 +178,46 @@ func parseFrameworkMessages(filePath string) (map[string]string, error) {
 				continue
 			}
 			for i, name := range valSpec.Names {
-				if name.Name != "messages" || i >= len(valSpec.Values) {
+				if name.Name != varName || i >= len(valSpec.Values) {
 					continue
 				}
+				found = true
 				lit, ok := valSpec.Values[i].(*ast.CompositeLit)
 				if !ok {
-					return nil, fmt.Errorf("%s: messages is not a composite literal", filePath)
+					return nil, fmt.Errorf("%s: %s is not a composite literal", filePath, varName)
 				}
 				for _, elt := range lit.Elts {
-					kv, ok := elt.(*ast.KeyValueExpr)
-					if !ok {
-						continue
+					var strLit *ast.BasicLit
+					switch e := elt.(type) {
+					case *ast.KeyValueExpr:
+						vLit, ok := e.Value.(*ast.BasicLit)
+						if !ok || vLit.Kind != token.STRING {
+							return nil, fmt.Errorf("%s: unexpected non-string map value in %s", filePath, varName)
+						}
+						strLit = vLit
+					case *ast.BasicLit:
+						if e.Kind != token.STRING {
+							return nil, fmt.Errorf("%s: unexpected non-string element in %s", filePath, varName)
+						}
+						strLit = e
+					default:
+						return nil, fmt.Errorf("%s: unexpected element in %s", filePath, varName)
 					}
-					kLit, okK := kv.Key.(*ast.BasicLit)
-					vLit, okV := kv.Value.(*ast.BasicLit)
-					if !okK || !okV || kLit.Kind != token.STRING || vLit.Kind != token.STRING {
-						return nil, fmt.Errorf("%s: unexpected non-string entry in messages map", filePath)
-					}
-					k, err := strconv.Unquote(kLit.Value)
+					v, err := strconv.Unquote(strLit.Value)
 					if err != nil {
-						return nil, fmt.Errorf("%s: unquoting key %s: %w", filePath, kLit.Value, err)
+						return nil, fmt.Errorf("%s: unquoting %s: %w", filePath, strLit.Value, err)
 					}
-					v, err := strconv.Unquote(vLit.Value)
-					if err != nil {
-						return nil, fmt.Errorf("%s: unquoting value for %q: %w", filePath, k, err)
-					}
-					result[k] = v
+					result = append(result, v)
 				}
 			}
 		}
 	}
 
+	if !found {
+		return nil, fmt.Errorf("%s: var %s not found", filePath, varName)
+	}
 	if len(result) == 0 {
-		return nil, fmt.Errorf("%s: no validation messages found", filePath)
+		return nil, fmt.Errorf("%s: var %s is empty", filePath, varName)
 	}
 
 	return result, nil
@@ -274,63 +307,8 @@ func fetchLocaleJSON(client *http.Client, url string) (map[string]string, error)
 	return out, nil
 }
 
-// buildNestedObject converts flat keys into a nested JSON object for dotted
-// keys (such as "min.string" -> {"min": {"string": "..."}}). If a dotted key's
-// prefix also exists as a flat key, that key is kept flat to avoid collisions.
-func buildNestedObject(flat map[string]string) map[string]any {
-	root := make(map[string]any, len(flat))
-
-	// Identify prefixes that collide with a flat key.
-	colliding := map[string]bool{}
-	for k := range flat {
-		parts := strings.Split(k, ".")
-		for i := 1; i < len(parts); i++ {
-			prefix := strings.Join(parts[:i], ".")
-			if _, exists := flat[prefix]; exists {
-				colliding[prefix] = true
-			}
-		}
-	}
-
-	for _, k := range slices.Sorted(maps.Keys(flat)) {
-		v := flat[k]
-		parts := strings.Split(k, ".")
-		if len(parts) == 1 {
-			root[k] = v
-			continue
-		}
-
-		// If any ancestor prefix collides with a flat key, keep the dotted key flat.
-		hasCollision := false
-		for i := 1; i < len(parts); i++ {
-			if colliding[strings.Join(parts[:i], ".")] {
-				hasCollision = true
-				break
-			}
-		}
-		if hasCollision {
-			root[k] = v
-			continue
-		}
-
-		curr := root
-		for _, seg := range parts[:len(parts)-1] {
-			next, ok := curr[seg].(map[string]any)
-			if !ok {
-				next = map[string]any{}
-				curr[seg] = next
-			}
-			curr = next
-		}
-		curr[parts[len(parts)-1]] = v
-	}
-
-	return root
-}
-
-func writeLocaleFile(locale string, flat map[string]string) error {
-	dir := filepath.Join("translations", locale)
-	if err := os.MkdirAll(dir, 0o755); err != nil {
+func writeLocaleFile(locale string, lines map[string]string) error {
+	if err := os.MkdirAll("translations", 0o755); err != nil {
 		return err
 	}
 
@@ -338,9 +316,9 @@ func writeLocaleFile(locale string, flat map[string]string) error {
 	enc := json.NewEncoder(&buf)
 	enc.SetEscapeHTML(false)
 	enc.SetIndent("", "  ")
-	if err := enc.Encode(buildNestedObject(flat)); err != nil {
+	if err := enc.Encode(lines); err != nil {
 		return fmt.Errorf("encoding %s: %w", locale, err)
 	}
 
-	return os.WriteFile(filepath.Join(dir, "validation.json"), buf.Bytes(), 0o644)
+	return os.WriteFile(filepath.Join("translations", locale+".json"), buf.Bytes(), 0o644)
 }
