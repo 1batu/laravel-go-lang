@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": ":attribute a wɔde ama no apue wɔ data leak mu. Yɛsrɛ sɛ paw :attribute foforo.",
   "The given data was invalid.": "Ná data a wɔde ama no nyɛ nokware.",
   "The password is incorrect.": "Password no nyɛ nokware.",
+  "The provided password is incorrect.": "Password no nyɛ nokware.",
   "The selected :attribute is invalid.": ":attribute a wɔapaw no nyɛ adwuma.",
   "These credentials do not match our records.": "Saa adansedi nkrataa yi ne yɛn kyerɛwtohɔ ahorow no nhyia.",
   "This password reset token is invalid.": "Saa password reset token yi nyɛ adwuma.",

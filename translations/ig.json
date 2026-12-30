@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "Ihe :attribute enyere apụtala na mwepu data. Biko họrọ :attribute dị iche.",
   "The given data was invalid.": "Data enyere ezighi ezi.",
   "The password is incorrect.": "Okwuntughe ezighi ezi.",
+  "The provided password is incorrect.": "Okwuntughe ezighi ezi.",
   "The selected :attribute is invalid.": ":attribute ahọpụtara ezighi ezi.",
   "These credentials do not match our records.": "Asambodo ndị a adabaghị na ndekọ anyị.",
   "This password reset token is invalid.": "Ihe nrụpụta nrụpụta okwuntughe a abaghị uru.",

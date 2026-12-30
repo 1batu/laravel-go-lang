@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "እቲ ዝተዋህበ :attribute ኣብ ምፍሳስ ዳታ ተራእዩ ኣሎ። በጃኹም ዝተፈላለየ :attribute ምረጹ።",
   "The given data was invalid.": "እቲ ዝተዋህበ ዳታ ቅኑዕ ኣይነበረን።",
   "The password is incorrect.": "እቲ ፓስዎርድ ጌጋ እዩ።",
+  "The provided password is incorrect.": "እቲ ፓስዎርድ ጌጋ እዩ።",
   "The selected :attribute is invalid.": "እቲ ዝተመርጸ :attribute ቅኑዕ ኣይኮነን።",
   "These credentials do not match our records.": "እዞም መረጋገጺታት ምስ መዛግብትና ኣይሰማምዑን እዮም።",
   "This password reset token is invalid.": "እዚ ናይ ምልክት ቃል ዳግመ-ምትዕርራይ ምልክት ቅኑዕ ኣይኮነን።",

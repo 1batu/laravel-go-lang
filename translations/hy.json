@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "Տվյալ :attribute-ը հայտնվել է տվյալների արտահոսքի մեջ։ Խնդրում ենք ընտրել մեկ այլ :attribute:",
   "The given data was invalid.": "Տրված տվյալներն անվավեր էին։",
   "The password is incorrect.": "Այս դաշտը պարունակում է անվավեր գաղտնաբառ։",
+  "The provided password is incorrect.": "Գաղտնաբառը սխալ է։",
   "The selected :attribute is invalid.": ":Attribute դաշտի ընտրված արժեքն անվավեր է։",
   "These credentials do not match our records.": "Մուտքագրված տվյալները սխալ են։",
   "This password reset token is invalid.": "Գաղտնաբառի վերականգնման կոդը սխալ է։",

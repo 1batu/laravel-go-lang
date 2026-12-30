@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "Lauko :attribute reikšmė pastebėta duomenų nutekėjimo metu. Prašome pasirinkti kitą :attribute reikšmę.",
   "The given data was invalid.": "Pateikti duomenys neteisingi.",
   "The password is incorrect.": "Slaptažodis yra neteisingas.",
+  "The provided password is incorrect.": "Slaptažodis neteisingas.",
   "The selected :attribute is invalid.": "Pasirinkta negaliojanti reikšmė :attribute.",
   "These credentials do not match our records.": "Prisijungimo duomenys neatitinka.",
   "This password reset token is invalid.": "Šis slaptažodžio raktas yra neteisingas.",

@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": ":attribute eziweereddwa zilabiseeko mu data leak. Nsaba olonde :attribute ez'enjawulo.",
   "The given data was invalid.": "Data eyaweebwa yali si ntuufu.",
   "The password is incorrect.": "Ekigambo ky'okuyingira si kituufu.",
+  "The provided password is incorrect.": "Ekigambo ky'okuyingira si kituufu.",
   "The selected :attribute is invalid.": ":attribute ezirondeddwa tezirina makulu.",
   "These credentials do not match our records.": "Ebiwandiiko bino tebikwatagana na biwandiiko byaffe.",
   "This password reset token is invalid.": "Akabonero kano ak'okuzzaawo password si ntuufu.",

@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "Adatszivárgásban jelent meg az adott :attribute. Kérjük, válasszon másik :attribute-at.",
   "The given data was invalid.": "A megadott adatok érvénytelenek voltak.",
   "The password is incorrect.": "A jelszó helytelen.",
+  "The provided password is incorrect.": "A megadott jelszó helytelen.",
   "The selected :attribute is invalid.": "A(z) :attribute értéke érvénytelen.",
   "These credentials do not match our records.": "Rossz email-jelszó páros.",
   "This password reset token is invalid.": "Ez az új jelszó generálásához tartozó token érvénytelen.",

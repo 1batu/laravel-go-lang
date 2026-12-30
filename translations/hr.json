@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "Vrijednost u :attribute se pojavila u curenju informacija. Molimo vas da odaberete drugu vrijednost za :attribute.",
   "The given data was invalid.": "Navedeni podaci nisu valjani.",
   "The password is incorrect.": "Lozinka nije ispravna.",
+  "The provided password is incorrect.": "Lozinka je pogrešna.",
   "The selected :attribute is invalid.": "Odabrano polje :attribute nije ispravno.",
   "These credentials do not match our records.": "Ovi podaci ne odgovaraju našima.",
   "This password reset token is invalid.": "Oznaka za ponovno postavljanje lozinke više nije važeća.",

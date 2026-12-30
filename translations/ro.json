@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": ":Attribute dat a apărut într-o scurgere de date. Vă rugăm să alegeți un alt :attribute.",
   "The given data was invalid.": "Datele date au fost nevalide.",
   "The password is incorrect.": "Parola e incorectă.",
+  "The provided password is incorrect.": "Parola este greșită.",
   "The selected :attribute is invalid.": "Câmpul :attribute selectat nu este valid.",
   "These credentials do not match our records.": "Datele de identificare nu pot fi confirmate.",
   "This password reset token is invalid.": "Codul de resetare a parolei este greșit.",

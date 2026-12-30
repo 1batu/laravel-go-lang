@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": ":Attribute داده شده در نشت داده ظاهر شده است. لطفاً یک :attribute متفاوت انتخاب کنید.",
   "The given data was invalid.": "داده دریافتی معتبر نمی‌باشد.",
   "The password is incorrect.": "رمزعبور اشتباه است.",
+  "The provided password is incorrect.": "رمزعبور اشتباه است.",
   "The selected :attribute is invalid.": ":Attribute انتخاب شده، معتبر نیست.",
   "These credentials do not match our records.": "مشخصات وارد شده با اطلاعات ما سازگار نیست.",
   "This password reset token is invalid.": "مشخصه‌ی بازگردانی رمز عبور معتبر نیست.",

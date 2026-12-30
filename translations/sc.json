@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "Su :attribute datu est apparidu in una diffusione de datos. Sèbera unu :attribute diferente.",
   "The given data was invalid.": "Is datos dados no funt vàlidos.",
   "The password is incorrect.": "Sa password no est curreta.",
+  "The provided password is incorrect.": "Sa password imbeniada no est curreta.",
   "The selected :attribute is invalid.": "Su balore seberadu pro :attribute no est bàlidu.",
   "These credentials do not match our records.": "Custas credentziales no torrant cun is registrus nostros.",
   "This password reset token is invalid.": "Custu token pro torrare a impostare sa password no est bàlidu.",

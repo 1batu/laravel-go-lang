@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "Dirreen :attribute kenname kun daataa saaxilame keessatti mul'ateera. Maaloo :attribute kan biraa filadhaa.",
   "The given data was invalid.": "Daataan kenname sirrii hin turre.",
   "The password is incorrect.": "Jechi icciitii sirrii miti.",
+  "The provided password is incorrect.": "Jechi icciitii sirrii miti.",
   "The selected :attribute is invalid.": "Dirreen :attribute filatame sirrii miti.",
   "These credentials do not match our records.": "Mirkaneessitoonni kun galmee keenyaan wal hin simne.",
   "This password reset token is invalid.": "Mallattoon jecha icciitii deebisuu kun sirrii miti.",

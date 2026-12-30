@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "Déi gegebene :attribute ass an engem Datelek opgetaucht. Wielt w.e.g. eng aner :attribute.",
   "The given data was invalid.": "Déi uginn Donnéeën waren ongëlteg.",
   "The password is incorrect.": "D'Passwuert ass falsch.",
+  "The provided password is incorrect.": "D'Passwuert ass falsch.",
   "The selected :attribute is invalid.": "Déi gewielte :attribute ass ongëlteg.",
   "These credentials do not match our records.": "Dës Umeldungsinformatiounen entspriechen net eise Rekorder.",
   "This password reset token is invalid.": "Dëse Passwuert zréckgesat Token ass ongëlteg.",

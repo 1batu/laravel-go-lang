@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "ပေးထားသော :attribute သည် ဒေတာပေါက်ကြားမှုတစ်ခုပေါ်လာသည်။ မတူညီသော :attribute ကို ရွေးပါ။",
   "The given data was invalid.": "ပေးထားသောဒေတာသည် မမှန်ကန်ပါ။",
   "The password is incorrect.": "စကားဝှက် မမှန်ပါ။",
+  "The provided password is incorrect.": "စကားဝှက် မမှန်ပါ။",
   "The selected :attribute is invalid.": "ရွေးချယ်ထားသော :attribute သည် မမှန်ကန်ပါ။",
   "These credentials do not match our records.": "ဤအထောက်အထားများသည် ကျွန်ုပ်တို့၏မှတ်တမ်းများနှင့် မကိုက်ညီပါ။",
   "This password reset token is invalid.": "ဤစကားဝှက် ပြန်လည်သတ်မှတ်ခြင်း တိုကင်သည် မမှန်ကန်ပါ။",

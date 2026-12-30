@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": ":attribute-ya hatî dayîn di lewazek daneyê de xuya bû. Ji kerema xwe :attribute cûda hilbijêrin.",
   "The given data was invalid.": "Daneyên hatî dayîn nederbasdar bûn.",
   "The password is incorrect.": "Şîfre çewt e.",
+  "The provided password is incorrect.": "Şîfre çewt e.",
   "The selected :attribute is invalid.": ":attribute bijartî nederbasdar e.",
   "These credentials do not match our records.": "Ev pêbawer bi qeydên me re li hev nakin.",
   "This password reset token is invalid.": "Ev nîşana vegerandina şîfreyê nederbasdar e.",

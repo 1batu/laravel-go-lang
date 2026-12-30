@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "ꯄꯤꯔꯤꯕꯥ :attribute ꯑꯁꯤ ꯗꯦꯇꯥ ꯂꯤꯛ ꯑꯃꯗꯥ ꯎꯕꯥ ꯐꯪꯂꯦ꯫ ꯆꯥꯅꯕꯤꯗꯨꯅꯥ ꯇꯣꯉꯥꯅꯕꯥ :attribute ꯈꯅꯕꯤꯌꯨ꯫",
   "The given data was invalid.": "ꯄꯤꯈꯤꯕꯥ ꯗꯦꯇꯥ ꯑꯗꯨ ꯑꯔꯥꯅꯕꯥ ꯑꯣꯏꯈꯤ꯫",
   "The password is incorrect.": "ꯄꯥꯁꯋꯥꯔꯗ ꯑꯗꯨ ꯑꯁꯣꯌꯕꯥ ꯑꯣꯏꯔꯦ꯫",
+  "The provided password is incorrect.": "ꯄꯥꯁꯋꯥꯔꯗ ꯑꯗꯨ ꯑꯁꯣꯌꯕꯥ ꯑꯣꯏꯔꯦ꯫",
   "The selected :attribute is invalid.": "ꯈꯅꯒꯠꯂꯕꯥ :attribute ꯑꯁꯤ ꯑꯁꯣꯌꯕꯥ ꯑꯃꯅꯤ꯫",
   "These credentials do not match our records.": "ꯍꯥꯌꯔꯤꯕꯥ ꯀ꯭ꯔꯦꯗꯦꯟꯁꯤꯑꯦꯂꯁꯤꯡ ꯑꯁꯤ ꯑꯩꯈꯣꯌꯒꯤ ꯔꯦꯀꯣꯔꯗꯁꯤꯡꯒꯥ ꯃꯥꯟꯅꯗꯦ꯫",
   "This password reset token is invalid.": "ꯄꯥꯁꯋꯥꯔꯗ ꯔꯤꯁꯦꯠ ꯇꯣꯀꯦꯟ ꯑꯁꯤ ꯑꯁꯣꯌꯕꯥ ꯑꯃꯅꯤ꯫",

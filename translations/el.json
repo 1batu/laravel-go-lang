@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "Το δεδομένο :attribute εμφανίστηκε σε μια διαρροή δεδομένων. Επιλέξτε ένα διαφορετικό :attribute.",
   "The given data was invalid.": "Τα δεδομένα που δόθηκαν δεν ήταν έγκυρα.",
   "The password is incorrect.": "Ο κωδικός πρόσβασης είναι λανθασμένος.",
+  "The provided password is incorrect.": "Ο κωδικός είναι λανθασμένος.",
   "The selected :attribute is invalid.": "Το επιλεγμένο :attribute δεν είναι αποδεκτό.",
   "These credentials do not match our records.": "Τα στοιχεία αυτά δεν ταιριάζουν με τα δικά μας.",
   "This password reset token is invalid.": "Το κλειδί αρχικοποίησης του συνθηματικού δεν είναι έγκυρο.",

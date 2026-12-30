@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": ":attribute oyo epesami ebimi na fuite ya ba données. Svp pona :attribute mosusu.",
   "The given data was invalid.": "Ba données oyo bapesaki ezalaki invalide.",
   "The password is incorrect.": "Mot de passe ezali malamu te.",
+  "The provided password is incorrect.": "Mot de passe ezali malamu te.",
   "The selected :attribute is invalid.": ":attribute oyo oponi ezali na ntina te.",
   "These credentials do not match our records.": "Ba credentiels oyo ekokani te na ba dossiers na biso.",
   "This password reset token is invalid.": "Jeton oyo ya kozongisa mot de passe ezali ya malamu te.",

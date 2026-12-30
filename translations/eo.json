@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "La donita :attribute aperis en datuma liko. Bonvolu elekti alian :attribute.",
   "The given data was invalid.": "La donitaj datumoj estis nevalidaj.",
   "The password is incorrect.": "La pasvorto estas malĝusta.",
+  "The provided password is incorrect.": "La pasvorto estas malĝusta.",
   "The selected :attribute is invalid.": "La elektita :attribute estas malvalida.",
   "These credentials do not match our records.": "Ĉi tiuj akreditaĵoj ne kongruas kun niaj rekordoj.",
   "This password reset token is invalid.": "Ĉi tiu pasvorta rekomencigita ĵetono estas nevalida.",

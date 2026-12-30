@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": ":Attribute iliyotolewa imeonekana katika uvujaji wa data. Tafadhali chagua :attribute tofauti.",
   "The given data was invalid.": "Data iliyotolewa ilikuwa batili.",
   "The password is incorrect.": "Nenosiri si sahihi.",
+  "The provided password is incorrect.": "Nenosiri ni sahihi.",
   "The selected :attribute is invalid.": "Sehemu :attribute iliyochaguliwa si halali.",
   "These credentials do not match our records.": "Hii hati tambulishi hailingani na rekodi zetu.",
   "This password reset token is invalid.": "Huu ufufuzi wa nenosiri si halali.",

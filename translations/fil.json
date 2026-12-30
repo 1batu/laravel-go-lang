@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "Ang ibinigay na :attribute ay lumabas sa isang data leak. Mangyaring pumili ng ibang :attribute.",
   "The given data was invalid.": "Ang ibinigay na data ay hindi wasto.",
   "The password is incorrect.": "Mali ang password.",
+  "The provided password is incorrect.": "Mali ang password.",
   "The selected :attribute is invalid.": "Hindi valid ang piniling :attribute.",
   "These credentials do not match our records.": "Ang mga kredensyal na ito ay hindi tumutugma sa aming mga talaan.",
   "This password reset token is invalid.": "Di-wasto ang token sa pag-reset ng password.",

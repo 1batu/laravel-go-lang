@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": ":attributeは情報漏洩した可能性があります。他の:attributeを選択してください。",
   "The given data was invalid.": "指定されたデータは無効でした。",
   "The password is incorrect.": "パスワードが正しくありません。",
+  "The provided password is incorrect.": "パスワードが正しくありません。",
   "The selected :attribute is invalid.": "選択された:attributeは、有効ではありません。",
   "These credentials do not match our records.": "認証に失敗しました。",
   "This password reset token is invalid.": "このパスワード再設定トークンは無効です。",

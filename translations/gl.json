@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "O :attribute indicado apareceu nunha fuga de datos. Escolle un :attribute diferente.",
   "The given data was invalid.": "Os datos proporcionados non eran válidos.",
   "The password is incorrect.": "O contrasinal é incorrecto.",
+  "The provided password is incorrect.": "O contrasinal é incorrecto.",
   "The selected :attribute is invalid.": "O :attribute seleccionado non é válido.",
   "These credentials do not match our records.": "Estas credenciais non coinciden cos nosos rexistros.",
   "This password reset token is invalid.": "Este token de restablecemento do contrasinal non é válido.",

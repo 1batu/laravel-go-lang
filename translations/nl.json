@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "Het opgegeven :attribute komt voor in een datalek. Kies een ander :attribute.",
   "The given data was invalid.": "De gegeven data was ongeldig.",
   "The password is incorrect.": "Huidig wachtwoord is onjuist.",
+  "The provided password is incorrect.": "Wachtwoord is onjuist.",
   "The selected :attribute is invalid.": ":Attribute is ongeldig.",
   "These credentials do not match our records.": "Deze combinatie van e-mailadres en wachtwoord is niet geldig.",
   "This password reset token is invalid.": "Dit wachtwoordhersteltoken is niet geldig.",

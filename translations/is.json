@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "Uppgefin :attribute hefur birst í gagnaleka. Vinsamlegast veldu aðra :attribute.",
   "The given data was invalid.": "Uppgefin gögn voru ógild.",
   "The password is incorrect.": "Lykilorðið er rangt.",
+  "The provided password is incorrect.": "Lykilorð er rangt.",
   "The selected :attribute is invalid.": "Reiturinn :attribute er ógildur.",
   "These credentials do not match our records.": "Þessi skilríki passa ekki við skrár okkar.",
   "This password reset token is invalid.": "Kóðinn til að endurheimta lykilorðið er rangur.",

@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "Дадените :attribute се појавија во истекување на податоци. Изберете различни :attribute.",
   "The given data was invalid.": "Дадените податоци беа неважечки.",
   "The password is incorrect.": "Лозинката е неточна.",
+  "The provided password is incorrect.": "Лозинката не е точна.",
   "The selected :attribute is invalid.": "Избраното поле :attribute е невалидно.",
   "These credentials do not match our records.": "Овие акредитиви не се совпаѓаат со нашите записи.",
   "This password reset token is invalid.": "Овој токен за ресетирање на лозинката е невалиден.",

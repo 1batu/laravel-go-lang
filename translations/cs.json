@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "Daných :attribute se objevilo v úniku dat. Vyberte prosím jiných :attribute.",
   "The given data was invalid.": "Uvedené údaje byly neplatné.",
   "The password is incorrect.": "Současné heslo není spravné.",
+  "The provided password is incorrect.": "Heslo je nesprávné.",
   "The selected :attribute is invalid.": "Zvolená hodnota pro :attribute je neplatná.",
   "These credentials do not match our records.": "Tyto přihlašovací údaje neodpovídají žadnému záznamu.",
   "This password reset token is invalid.": "Klíč pro obnovu hesla je nesprávný.",

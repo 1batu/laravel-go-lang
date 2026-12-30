@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": ":attribute ɗin da aka bayar ya bayyana a cikin zubewar bayanai. Da fatan za a zaɓi wani :attribute daban.",
   "The given data was invalid.": "Bayanan da aka bayar ba daidai ba ne.",
   "The password is incorrect.": "Kalmar wucewa ba daidai ba ce.",
+  "The provided password is incorrect.": "Kalmar wucewa ba daidai ba ce.",
   "The selected :attribute is invalid.": "Zaɓaɓɓen :attribute ba daidai ba ne.",
   "These credentials do not match our records.": "Waɗannan takaddun shaida ba su dace da bayananmu ba.",
   "This password reset token is invalid.": "Wannan alamar sake saitin kalmar sirri bata aiki.",

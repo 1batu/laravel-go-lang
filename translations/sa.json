@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "दत्तं :attribute अनधिकृततया प्रकाशितेषु दत्तांशेषु प्राप्तम्। कृपया अन्यत् :attribute वृणोतु।",
   "The given data was invalid.": "दत्तः दत्तांशः अमान्यः आसीत् ।",
   "The password is incorrect.": "गुप्तशब्दः अशुद्धः अस्ति ।",
+  "The provided password is incorrect.": "गुप्तशब्दः अशुद्धः अस्ति ।",
   "The selected :attribute is invalid.": "चयनितं :attribute अमान्यम्।",
   "These credentials do not match our records.": "एतानि प्रमाणपत्राणि अस्माकं अभिलेखैः सह न मेलन्ति ।",
   "This password reset token is invalid.": "इदं गुप्तशब्दपुनर्स्थापनटोकनं अमान्यम् अस्ति ।",

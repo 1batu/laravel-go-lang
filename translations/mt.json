@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "L-:attribute mogħtija deher fi tnixxija tad-dejta. Jekk jogħġbok agħżel :attribute differenti.",
   "The given data was invalid.": "Id-dejta mogħtija kienet invalida.",
   "The password is incorrect.": "Il-password mhix korretta.",
+  "The provided password is incorrect.": "Il-password mhix korretta.",
   "The selected :attribute is invalid.": "L-:attribute magħżula hija invalida.",
   "These credentials do not match our records.": "Dawn il-kredenzjali ma jaqblux mar-rekords tagħna.",
   "This password reset token is invalid.": "Dan it-token ta' reset tal-password huwa invalidu.",

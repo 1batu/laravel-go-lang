@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": ":attribute sa a parèt nan yon fwit done. Tanpri chwazi yon lòt :attribute.",
   "The given data was invalid.": "Done yo bay yo pa valab.",
   "The password is incorrect.": "Modpas la pa kòrèk.",
+  "The provided password is incorrect.": "Modpas ou bay la pa kòrèk.",
   "The selected :attribute is invalid.": ":attribute ou chwazi a pa valab.",
   "These credentials do not match our records.": "Enfòmasyon koneksyon sa yo pa koresponn ak sa nou genyen yo.",
   "This password reset token is invalid.": "Jeton reinitializasyon modpas sa a pa valab.",

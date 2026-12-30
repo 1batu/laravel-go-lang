@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "Verilen :attribute bir veri sızıntısında ortaya çıktı. Lütfen farklı bir :attribute seçin.",
   "The given data was invalid.": "Verilen veriler geçersizdi.",
   "The password is incorrect.": "Parola hatalı.",
+  "The provided password is incorrect.": "Parola geçersiz.",
   "The selected :attribute is invalid.": "Seçili :attribute geçersiz.",
   "These credentials do not match our records.": "Bu kimlik bilgileri kayıtlarımızla eşleşmiyor.",
   "This password reset token is invalid.": "Parola sıfırlama kodu geçersiz.",

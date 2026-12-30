@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": ":Attribute ini telah muncul di kebocoran data. Silahkan memilih :attribute yang berbeda.",
   "The given data was invalid.": "Data yang diberikan tidak valid.",
   "The password is incorrect.": "Kata sandi salah.",
+  "The provided password is incorrect.": "Kata sandi salah.",
   "The selected :attribute is invalid.": ":Attribute yang dipilih tidak valid.",
   "These credentials do not match our records.": "Identitas tersebut tidak cocok dengan data kami.",
   "This password reset token is invalid.": "Token pengaturan ulang kata sandi tidak sah.",

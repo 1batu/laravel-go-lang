@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": ":Attribute tí a fún ti hàn nínú ìjòjẹ̀dáta kan. Jọ̀wọ́ yan :attribute míì.",
   "The given data was invalid.": "Awọn data ti a fifun ko wulo.",
   "The password is incorrect.": "Ọrọigbaniwọle kò tọ́.",
+  "The provided password is incorrect.": "Ọrọigbaniwọle tí a pèsè kò tọ́.",
   "The selected :attribute is invalid.": "Aṣàyàn :attribute kò wulo.",
   "These credentials do not match our records.": "Ìjẹrisi wọ̀nyí kò bá ìkọ̀wé wa mu.",
   "This password reset token is invalid.": "Àmì ìtúnṣe ọrọigbaniwọle yìí kò tọ́.",

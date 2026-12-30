@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "Trường được nhận :attribute đã xuất hiện trong một vụ rò rỉ dữ liệu. Vui lòng chọn một :attribute khác.",
   "The given data was invalid.": "Dữ liệu nhận được không hợp lệ.",
   "The password is incorrect.": "Mật khẩu không đúng.",
+  "The provided password is incorrect.": "Mật khẩu không đúng.",
   "The selected :attribute is invalid.": "Giá trị đã chọn trong trường :attribute không hợp lệ.",
   "These credentials do not match our records.": "Thông tin tài khoản không tìm thấy trong hệ thống.",
   "This password reset token is invalid.": "Mã khôi phục mật khẩu không hợp lệ.",

@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": ":attribute dilenw bɔra kunnafonidilan dɔ kɔnɔ. Aw ye :attribute wɛrɛ sugandi.",
   "The given data was invalid.": "Donan minnu dira, olu tun tɛ tiɲɛ ye.",
   "The password is incorrect.": "Daɲɛ dogolen tɛ tiɲɛ ye.",
+  "The provided password is incorrect.": "Daɲɛ dogolen tɛ tiɲɛ ye.",
   "The selected :attribute is invalid.": ":attribute sugandilenw tɛ baara kɛ.",
   "These credentials do not match our records.": "O seereyaw tɛ bɛn an ka sɛbɛnw ma.",
   "This password reset token is invalid.": "Nin password reset token in tɛ baara kɛ.",

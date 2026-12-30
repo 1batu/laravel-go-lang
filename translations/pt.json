@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "O campo :attribute apareceu numa fuga de dados. Por favor, escolha um :attribute diferente.",
   "The given data was invalid.": "Os dados fornecidos são inválidos.",
   "The password is incorrect.": "A palavra-passe está incorreta.",
+  "The provided password is incorrect.": "A palavra-passe está errada.",
   "The selected :attribute is invalid.": "O campo :attribute contém um valor inválido.",
   "These credentials do not match our records.": "As credenciais indicadas não coincidem com as registadas no sistema.",
   "This password reset token is invalid.": "Este código de recuperação da palavra-passe é inválido.",

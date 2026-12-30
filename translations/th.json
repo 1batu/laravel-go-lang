@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "ข้อมูล :attribute นี้ถูกพบในข้อมูลที่รั่วไหล โปรดเลือก :attribute อื่น",
   "The given data was invalid.": "ข้อมูลที่ระบุไม่ถูกต้อง",
   "The password is incorrect.": "รหัสผ่านไม่ถูกต้อง",
+  "The provided password is incorrect.": "รหัสผ่านไม่ถูกต้อง",
   "The selected :attribute is invalid.": "ข้อมูล ที่เลือกจาก :attribute ไม่ถูกต้อง",
   "These credentials do not match our records.": "ข้อมูลที่ใช้ในการยืนยันตัวตนไม่ถูกต้อง",
   "This password reset token is invalid.": "ชุดรหัสสำหรับเปลี่ยนรหัสผ่านไม่ถูกต้อง",

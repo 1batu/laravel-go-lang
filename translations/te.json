@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "ఇచ్చిన :attribute డేటా లీక్‌లో కనిపించింది. దయచేసి వేరే :attributeని ఎంచుకోండి.",
   "The given data was invalid.": "ఇచ్చిన డేటా చెల్లదు.",
   "The password is incorrect.": "పాస్వర్డ్ తప్పు.",
+  "The provided password is incorrect.": "పాస్వర్డ్ తప్పు.",
   "The selected :attribute is invalid.": "ఎంచుకున్న :attribute చెల్లనివి.",
   "These credentials do not match our records.": "ఈ ఆధారాలు మా రికార్డులతో సరిపోలడం లేదు.",
   "This password reset token is invalid.": "ఈ పాస్‌వర్డ్ రీసెట్ టోకెన్ చెల్లదు.",

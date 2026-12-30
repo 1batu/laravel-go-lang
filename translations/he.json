@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "ה-:attribute הנתון הופיע בדליפת נתונים. אנא בחר :attribute שונה.",
   "The given data was invalid.": "הנתונים שניתנו לא היו חוקיים.",
   "The password is incorrect.": "הסיסמא לא נכונה.",
+  "The provided password is incorrect.": "הסיסמה שגויה.",
   "The selected :attribute is invalid.": "בחירת ה-:attribute אינה תקפה.",
   "These credentials do not match our records.": "פרטים אלה אינם תואמים את רישומינו.",
   "This password reset token is invalid.": "אסימון איפוס הסיסמה הזה לא תקני.",

@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "De opjûne :attribute is ferskynd yn in gegevenslek. Kies asjebleaft in oare :attribute.",
   "The given data was invalid.": "De opjûne gegevens wiene ûnjildich.",
   "The password is incorrect.": "It wachtwurd is ferkeard.",
+  "The provided password is incorrect.": "It wachtwurd is ferkeard.",
   "The selected :attribute is invalid.": "De selektearre :attribute is ûnjildich.",
   "These credentials do not match our records.": "Dizze bewiisbrieven komme net oerien mei ús records.",
   "This password reset token is invalid.": "Dit wachtwurd weromsette token is ûnjildich.",

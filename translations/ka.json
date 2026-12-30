@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "მოცემული :attribute გამოჩნდა მონაცემთა გაჟონვაში. გთხოვთ, აირჩიოთ სხვა :attribute.",
   "The given data was invalid.": "მოცემული მონაცემები არასწორი იყო.",
   "The password is incorrect.": "პაროლი არასწორია.",
+  "The provided password is incorrect.": "პაროლი არასწორია.",
   "The selected :attribute is invalid.": "არჩეული :attribute არასწორია.",
   "These credentials do not match our records.": "მომხმარებელი ამ მონაცემებით არ არსებობს.",
   "This password reset token is invalid.": "პაროლის განახლების კოდი არასწორია.",

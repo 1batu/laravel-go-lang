@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "Dotais :attribute ir parādījies datu noplūdē. Lūdzu, izvēlieties citu :attribute.",
   "The given data was invalid.": "Norādītie dati nebija derīgi.",
   "The password is incorrect.": "Parole ir nepareiza.",
+  "The provided password is incorrect.": "Parole ir nepareiza.",
   "The selected :attribute is invalid.": "izvēlētais :attribute ir nederīgs.",
   "These credentials do not match our records.": "Šie dati neatbilst mūsu reģistram.",
   "This password reset token is invalid.": "Paroles nomaiņas talons ir nederīgs.",

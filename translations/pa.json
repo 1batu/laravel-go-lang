@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "ਦਿੱਤਾ ਗਿਆ :attribute ਡਾਟਾ ਲੀਕ 'ਚ ਸਾਹਮਣੇ ਆਇਆ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਕੋਈ ਵੱਖਰਾ :attribute ਚੁਣੋ।",
   "The given data was invalid.": "ਦਿੱਤਾ ਗਿਆ ਡੇਟਾ ਅਵੈਧ ਸੀ।",
   "The password is incorrect.": "ਪਾਸਵਰਡ ਗਲਤ ਹੈ।",
+  "The provided password is incorrect.": "ਪਾਸਵਰਡ ਗਲਤ ਹੈ।",
   "The selected :attribute is invalid.": "ਚੁਣਿਆ ਗਿਆ :attribute ਅਵੈਧ ਹੈ।",
   "These credentials do not match our records.": "ਇਹ ਪ੍ਰਮਾਣ ਪੱਤਰ ਸਾਡੇ ਰਿਕਾਰਡਾਂ ਨਾਲ ਮੇਲ ਨਹੀਂ ਖਾਂਦੇ।",
   "This password reset token is invalid.": "ਇਹ ਪਾਸਵਰਡ ਰੀਸੈਟ ਟੋਕਨ ਅਵੈਧ ਹੈ।",

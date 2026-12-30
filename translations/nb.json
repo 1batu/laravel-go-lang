@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "Det oppgitte :attribute har dukket opp i en datalekkasje. Velg en annen :attribute.",
   "The given data was invalid.": "De oppgitte dataene var ugyldige.",
   "The password is incorrect.": "Oppgitt passord er feil.",
+  "The provided password is incorrect.": "Passordet er feil.",
   "The selected :attribute is invalid.": "Den valgte :attribute er ugyldig.",
   "These credentials do not match our records.": "Disse opplysningene samsvarer ikke med hva vi har lagret.",
   "This password reset token is invalid.": "Denne koden for å nullstille passordet er ugyldig.",

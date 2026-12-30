@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "بەهای :attribute کە نووسیوتە لە دزەپێکردنی داتادا دەرکەوتووە. تکایە بەهایەکی تر بۆ :attribute هەڵبژێرە.",
   "The given data was invalid.": "داتاکانی پێدراو نادروست بوون.",
   "The password is incorrect.": "وشەی نهێنی هەڵەیە.",
+  "The provided password is incorrect.": "وشەی نهێنی هەڵەیە.",
   "The selected :attribute is invalid.": "بەهای هەڵبژێردراو بۆ :attribute نادروستە.",
   "These credentials do not match our records.": "ئەم بڕوانامانە لەگەڵ تۆمارەکانماندا ناگونجێت.",
   "This password reset token is invalid.": "ئەم نیشانەیەی ڕێستکردنی وشەی نهێنی نادروستە.",

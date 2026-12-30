@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": ":Attribute è presente negli archivi dei dati trafugati. Per piacere scegli un valore differente per :attribute.",
   "The given data was invalid.": "I dati forniti non sono validi.",
   "The password is incorrect.": "Password non valida.",
+  "The provided password is incorrect.": "La password fornita non è corretta.",
   "The selected :attribute is invalid.": "Il valore selezionato per :attribute non è valido.",
   "These credentials do not match our records.": "Credenziali non valide.",
   "This password reset token is invalid.": "Questo token di reset della password non è valido.",

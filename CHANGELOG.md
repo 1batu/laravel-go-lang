@@ -2,6 +2,12 @@
 
 All notable changes to this package are documented in this file.
 
+## v0.3.1 - 2026-12-30
+
+### Changed
+
+- Upgrade `go.laravel.com` to `v0.7.0` and regenerate embedded translations from Laravel-Lang.
+
 ## v0.3.0 - 2026-12-23
 
 ### Changed

@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": ":attribute-ka la siiyay ayaa ka soo muuqday daadinta xogta. Fadlan dooro :attribute ka duwan",
   "The given data was invalid.": "Xogta la siiyay waxay ahayd mid khaldan",
   "The password is incorrect.": "Furaha sirta ah waa khalad",
+  "The provided password is incorrect.": "Furaha sirta ah waa khalad",
   "The selected :attribute is invalid.": ":attribute la doortay ma saxna.",
   "These credentials do not match our records.": "Aqoonsigani kuma eka diiwaannadayada.",
   "This password reset token is invalid.": "Calaamaddan dib u dejintu sirta ah waa mid aan shaqayn.",

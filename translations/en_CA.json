@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "The given :attribute has appeared in a data leak. Please choose a different :attribute.",
   "The given data was invalid.": "The given data was invalid.",
   "The password is incorrect.": "The password is incorrect.",
+  "The provided password is incorrect.": "The provided password is incorrect.",
   "The selected :attribute is invalid.": "The selected :attribute is invalid.",
   "These credentials do not match our records.": "These credentials do not match our records.",
   "This password reset token is invalid.": "This password reset token is invalid.",

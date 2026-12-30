@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "Antud :attribute on ilmunud andmelekkesse. Valige mõni muu :attribute.",
   "The given data was invalid.": "Antud andmed olid kehtetud.",
   "The password is incorrect.": "Parool on vale.",
+  "The provided password is incorrect.": "Parool on vale.",
   "The selected :attribute is invalid.": "Valitud :attribute on vigane.",
   "These credentials do not match our records.": "Need andmed ei klapi meie kirjetega.",
   "This password reset token is invalid.": "See parooli lähtestamise tunnus on vigane.",

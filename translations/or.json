@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "ଦିଆଯାଇଥିବା :attribute ଟି ଡାଟା ଲିକ୍ ରେ ଦେଖାଦେଇଛି | ଦୟାକରି ଏକ ଭିନ୍ନ :attribute ବାଛନ୍ତୁ |",
   "The given data was invalid.": "ପ୍ରଦତ୍ତ ତଥ୍ୟ ଅବ alid ଧ ଥିଲା |",
   "The password is incorrect.": "ପାସୱାର୍ଡ ଭୁଲ୍ ଅଟେ |",
+  "The provided password is incorrect.": "ପାସୱାର୍ଡ ଭୁଲ୍ ଅଟେ |",
   "The selected :attribute is invalid.": "ମନୋନୀତ :attribute ଅବ alid ଧ ଅଟେ |",
   "These credentials do not match our records.": "ଏହି ପରିଚୟପତ୍ରଗୁଡିକ ଆମର ରେକର୍ଡଗୁଡିକ ସହିତ ମେଳ ଖାଉ ନାହିଁ |",
   "This password reset token is invalid.": "ଏହି ପାସୱାର୍ଡ ପୁନ et ସେଟ୍ ଟୋକନ୍ ଅବ alid ଧ ଅଟେ |",

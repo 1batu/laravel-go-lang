@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "দিয়া :attribute এটা তথ্য ফাদিলত পোৱা গৈছে। অনুগ্ৰহ কৰি বেলেগ এটা :attribute বাছি লওক।",
   "The given data was invalid.": "দিয়া তথ্যসমূহ অবৈধ আছিল।",
   "The password is incorrect.": "পাছৱৰ্ডটো ভুল।",
+  "The provided password is incorrect.": "পাছৱৰ্ডটো ভুল।",
   "The selected :attribute is invalid.": "নিৰ্বাচিত :attribute বৈধ নহয়।",
   "These credentials do not match our records.": "এই প্ৰমাণপত্ৰসমূহ আমাৰ ৰেকৰ্ডৰ সৈতে মিল নাই।",
   "This password reset token is invalid.": "এই গুপ্তশব্দ পুনৰায় নিৰ্ধাৰণ টোকেন অবৈধ।",

@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "የተሰጠው :attribute በመረጃ መፍሰስ ውስጥ ታይቷል። እባክዎ የተለየ :attribute ይምረጡ።",
   "The given data was invalid.": "የተሰጠው ውሂብ ልክ ያልሆነ ነበር።",
   "The password is incorrect.": "የይለፍ ቃሉ የተሳሳተ ነው።",
+  "The provided password is incorrect.": "የይለፍ ቃሉ የተሳሳተ ነው።",
   "The selected :attribute is invalid.": "የተመረጠው :attribute ልክ ያልሆነ ነው።",
   "These credentials do not match our records.": "እነዚህ ምስክርነቶች ከኛ መዝገቦች ጋር አይዛመዱም።",
   "This password reset token is invalid.": "ይህ የይለፍ ቃል ዳግም ማስጀመሪያ ማስመሰያ ልክ ያልሆነ ነው።",

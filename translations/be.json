@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "Дадзеныя :attribute з'явіліся ў выніку ўцечкі дадзеных. Выберыце іншыя :attribute.",
   "The given data was invalid.": "Уведзеныя даныя несапраўдныя.",
   "The password is incorrect.": "Пароль няправільны.",
+  "The provided password is incorrect.": "Пароль няправільны.",
   "The selected :attribute is invalid.": "Выбранае значэнне для :attribute памылкова.",
   "These credentials do not match our records.": "Імя карыстальніка і пароль не супадаюць.",
   "This password reset token is invalid.": "Памылковы код скіду пароля.",

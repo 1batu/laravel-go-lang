@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "ලබා දී ඇති :attribute දත්ත කාන්දුවක පෙනී ඇත. කරුණාකර වෙනස් :attributeක් තෝරන්න.",
   "The given data was invalid.": "ලබා දී ඇති දත්ත වලංගු නොවේ.",
   "The password is incorrect.": "මුරපදය වලංගු නොවේ.",
+  "The provided password is incorrect.": "මුරපදය වැරදිය.",
   "The selected :attribute is invalid.": "මෙම තෝරා ඇත :attribute වලංගු නැත.",
   "These credentials do not match our records.": "මෙම අක්ත පත්‍ර අපගේ වාර්තා වලට ගැලපෙන්නේ නැත.",
   "This password reset token is invalid.": "මෙම මුරපද යළි පිහිටුවීමේ ටෝකනය වලංගු නොවේ.",

@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "Берилген :attribute маалымат агып чыгууда пайда болду. Сураныч, башка :attribute тандаңыз.",
   "The given data was invalid.": "Берилген маалымат жараксыз болгон.",
   "The password is incorrect.": "Сырсөз туура эмес.",
+  "The provided password is incorrect.": "Сырсөз туура эмес.",
   "The selected :attribute is invalid.": "Тандалган :attribute жараксыз.",
   "These credentials do not match our records.": "Бул эсептик маалыматтар биздин рекорддорубузга дал келбейт.",
   "This password reset token is invalid.": "Бул сырсөздү баштапкы абалга келтирүү белгиси жараксыз.",

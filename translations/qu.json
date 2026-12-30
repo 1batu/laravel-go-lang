@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "Qusqayki :attribute nisqaqa willakuykuna pakasqa kayninta chinkaptin rikurirqa. Ama hina kaspa, huk :attribute nisqata akllay.",
   "The given data was invalid.": "Chay qusqa willakuykunaqa manam allinchu karqa.",
   "The password is incorrect.": "Yaykuna rimayqa pantasqam.",
+  "The provided password is incorrect.": "Yaykuna rimayqa pantasqam.",
   "The selected :attribute is invalid.": "Akllasqa :attribute mana allinchu.",
   "These credentials do not match our records.": "Kay credencialkunaqa manam registroykuwan tupanchu.",
   "This password reset token is invalid.": "Kay yaykuna rimay kutichiy token mana allinchu.",

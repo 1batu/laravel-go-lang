@@ -122,3 +122,29 @@ func TestEnglishLocaleIgnoresFallbackLocale(t *testing.T) {
 		t.Errorf("email = %q, want [\"The email field is required.\"]", msgs)
 	}
 }
+
+// Verifies Traditional Chinese regional locales keep their own files alongside Turkish.
+func TestAppLocaleTranslatesPasswordMessage(t *testing.T) {
+	const key = "The provided password is incorrect."
+
+	tests := []struct {
+		locale string
+		want   string
+	}{
+		{locale: "zh_TW", want: "密碼錯誤"},
+		{locale: "zh_HK", want: "密碼錯誤。"},
+		{locale: "tr", want: "Parola geçersiz."},
+	}
+
+	for _, tc := range tests {
+		t.Run(tc.locale, func(t *testing.T) {
+			client := newApp(t, laravel.Options{}, laraveltest.Env(map[string]string{
+				"APP_LOCALE": tc.locale,
+			}))
+			got := lang.Get(client.Context(), key)
+			if got != tc.want {
+				t.Errorf("lang.Get(%q) for %s = %q, want %q", key, tc.locale, got, tc.want)
+			}
+		})
+	}
+}

@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "Emandako :attribute datu-filtrazio batean agertu da. Mesedez, aukeratu beste :attribute bat.",
   "The given data was invalid.": "Emandako datuak baliogabeak ziren.",
   "The password is incorrect.": "Pasahitza okerra da.",
+  "The provided password is incorrect.": "Pasahitza ez da zuzena.",
   "The selected :attribute is invalid.": ":Attribute baliogabea da.",
   "These credentials do not match our records.": "Kredentzial hauek ez datoz bat gure erregistroekin.",
   "This password reset token is invalid.": "Pasahitza berreskuratzeko tokena baliogabea da.",

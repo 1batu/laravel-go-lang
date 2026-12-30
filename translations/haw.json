@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "Ua ʻike ʻia ka :attribute i hāʻawi ʻia i kahi leak data. E ʻoluʻolu e koho i kahi :attribute ʻokoʻa.",
   "The given data was invalid.": "He kūpono ʻole ka ʻikepili i hāʻawi ʻia.",
   "The password is incorrect.": "ʻAʻole pololei ka ʻōlelo huna.",
+  "The provided password is incorrect.": "ʻAʻole pololei ka ʻōlelo huna.",
   "The selected :attribute is invalid.": "He kūpono ʻole ka :attribute i koho ʻia.",
   "These credentials do not match our records.": "ʻAʻole kūlike kēia mau hōʻoia i kā mākou moʻolelo.",
   "This password reset token is invalid.": "ʻAʻole kūpono kēia hōʻailona hoʻonohonoho ʻōlelo huna.",

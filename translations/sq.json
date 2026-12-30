@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": ":Attribute e dhënë është shfaqur në një rrjedhje të dhënash. Ju lutemi zgjidhni një :attribute të ndryshme.",
   "The given data was invalid.": "Të dhënat e dhëna ishin të pavlefshme.",
   "The password is incorrect.": "Fjalëkalimi është i pasaktë.",
+  "The provided password is incorrect.": "Fjalëkalimi është i pasaktë.",
   "The selected :attribute is invalid.": ":Attribute përzgjedhur është i/e pasaktë.",
   "These credentials do not match our records.": "Këto të dhëna nuk përputhen me të dhënat tona.",
   "This password reset token is invalid.": "Ky tallon për ndryshimin e fjalëkalimit është i pasaktë.",

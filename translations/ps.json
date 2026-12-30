@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "ورکړل شوي :attribute د معلوماتو لیک کې څرګند شوي. مهرباني وکړئ یو بل :attribute غوره کړئ.",
   "The given data was invalid.": "ورکړل شوي معلومات ناسم وو.",
   "The password is incorrect.": "پټنوم غلط دی.",
+  "The provided password is incorrect.": "پټنوم غلط دی.",
   "The selected :attribute is invalid.": ":Attribute موجود.",
   "These credentials do not match our records.": "داسې ریکارډ شتون نلري چې د اعتبار معلومات سره سمون لري.",
   "This password reset token is invalid.": "د دې کارن د بیاکتنې نښه ناباوره ده.",

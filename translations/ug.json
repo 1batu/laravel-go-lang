@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "بېرىلگەن :attribute سانلىق مەلۇمات ئاشكارىلاندى. باشقا :attribute نى تاللاڭ.",
   "The given data was invalid.": "بېرىلگەن سانلىق مەلۇمات ئىناۋەتسىز.",
   "The password is incorrect.": "پارول خاتا.",
+  "The provided password is incorrect.": "پارول خاتا.",
   "The selected :attribute is invalid.": "تاللانغان قىممەت :attribute ئىناۋەتسىز.",
   "These credentials do not match our records.": "قوللانچى نامى ياكى پارولدا خاتالىق بار.",
   "This password reset token is invalid.": "پارولنى قايتا بېكىتىش ئىجازەت كودى ئىناۋەتسىز.",

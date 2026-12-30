@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "Киритилган :attribute қиймати маълумотлар оқиб кетишида учраган. Илтимос, бошқа :attribute ни танланг.",
   "The given data was invalid.": "Ushbu ma'lumotlar yaroqsiz edi.",
   "The password is incorrect.": "Парол нотўғри.",
+  "The provided password is incorrect.": "Нотўғри парол.",
   "The selected :attribute is invalid.": ":Attribute учун танланган қиймат хато.",
   "These credentials do not match our records.": "Бундай маълумотларга эга фойдаланувчи мавжуд эмас.",
   "This password reset token is invalid.": "Ушбу паролни қайта тиклаш коди нотўғри.",

@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "给定的 :attribute 已出现数据泄漏。请选择不同的 :attribute。",
   "The given data was invalid.": "给定的数據無效。",
   "The password is incorrect.": "當前密碼不正確。",
+  "The provided password is incorrect.": "密碼錯誤。",
   "The selected :attribute is invalid.": "所揀選的 :attribute 選項無效。",
   "These credentials do not match our records.": "用戶名或密碼錯誤。",
   "This password reset token is invalid.": "密碼重設碼不正確。",

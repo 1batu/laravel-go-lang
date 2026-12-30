@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "கொடுக்கப்பட்ட :attribute தரவு கசிவில் தோன்றியுள்ளது. வேறு :attribute ஒன்றைத் தேர்ந்தெடுக்கவும்.",
   "The given data was invalid.": "கொடுக்கப்பட்ட தரவு தவறானது.",
   "The password is incorrect.": "கடவுச்சொல் தவறானது.",
+  "The provided password is incorrect.": "வழங்கப்பட்ட கடவுச்சொல் தவறானது.",
   "The selected :attribute is invalid.": "தேர்ந்தெடுக்கப்பட்ட :attribute தவறானது.",
   "These credentials do not match our records.": "இந்த சான்றுகள் எங்கள் பதிவுகளுடன் பொருந்தவில்லை.",
   "This password reset token is invalid.": "இந்த கடவுச்சொல் மீட்டமைப்பு குறியீடு தவறானது.",

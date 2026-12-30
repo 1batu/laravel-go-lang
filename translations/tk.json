@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "Berlen :attribute maglumat syzdyrylyşynda peýda boldy. Başga :attribute saýlaň.",
   "The given data was invalid.": "Berlen maglumatlar nädogry",
   "The password is incorrect.": "Parol nädogry",
+  "The provided password is incorrect.": "Parol nädogry",
   "The selected :attribute is invalid.": "Saýlanan :attribute geçersiz.",
   "These credentials do not match our records.": "Bu şahsyýetnamalar, ýazgylarymyza gabat gelmeýär.",
   "This password reset token is invalid.": "Açarsöz tazeleme söz birligi ýalňyş.",

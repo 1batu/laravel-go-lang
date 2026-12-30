@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "Lo :attribute indicat es estat trobat dins una fuita de donadas. Causissètz un autre :attribute.",
   "The given data was invalid.": "The given data was invalid.",
   "The password is incorrect.": "Lo senhal es incorrècte.",
+  "The provided password is incorrect.": "Lo senhal es incorrèct",
   "The selected :attribute is invalid.": "Lo camp :attribute seleccionat es invalid.",
   "These credentials do not match our records.": "Aqueles identificants correspondon pas a nòstres enregistraments.",
   "This password reset token is invalid.": "Aqueste geton de reïnicializacion es invalid.",

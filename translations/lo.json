@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": ":attribute ທີ່ໃຫ້ໄດ້ປະກົດຢູ່ໃນການຮົ່ວໄຫລຂອງຂໍ້ມູນ. ກະລຸນາເລືອກ :attribute ອັນອື່ນ.",
   "The given data was invalid.": "ຂໍ້ມູນທີ່ລະບຸນັ້ນບໍ່ຖືກຕ້ອງ.",
   "The password is incorrect.": "ລະຫັດຜ່ານບໍ່ຖືກຕ້ອງ.",
+  "The provided password is incorrect.": "ລະຫັດຜ່ານບໍ່ຖືກຕ້ອງ.",
   "The selected :attribute is invalid.": ":attribute ທີ່ເລືອກບໍ່ຖືກຕ້ອງ.",
   "These credentials do not match our records.": "ຂໍ້ມູນປະຈຳຕົວເຫຼົ່ານີ້ບໍ່ກົງກັບບັນທຶກຂອງພວກເຮົາ.",
   "This password reset token is invalid.": "token ຣີເຊັດລະຫັດຜ່ານນີ້ບໍ່ຖືກຕ້ອງ.",

@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "Tá an :attribute tugtha le feiceáil i sceitheadh ​​sonraí. Roghnaigh :attribute gcinn eile le do thoil.",
   "The given data was invalid.": "Bhí na sonraí a tugadh neamhbhailí.",
   "The password is incorrect.": "Tá an pasfhocal mícheart.",
+  "The provided password is incorrect.": "Tá an pasfhocal mícheart.",
   "The selected :attribute is invalid.": "Tá an :attribute roghnaithe neamhbhailí.",
   "These credentials do not match our records.": "Ní mheaitseálann na dintiúir seo ár dtaifid.",
   "This password reset token is invalid.": "Tá an comhartha athshocraithe pasfhocail seo neamhbhailí.",

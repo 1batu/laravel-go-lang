@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "Бирелгән :attribute мәгълүмат агып чыккан. Зинһар, бүтән :attributeны сайлагыз.",
   "The given data was invalid.": "Бирелгән мәгълүматлар дөрес түгел.",
   "The password is incorrect.": "Серсүз дөрес түгел.",
+  "The provided password is incorrect.": "Серсүз дөрес түгел.",
   "The selected :attribute is invalid.": "Сайланган :attribute дөрес түгел.",
   "These credentials do not match our records.": "Бу таныклыклар безнең язмаларга туры килми.",
   "This password reset token is invalid.": "Бу серсүзне яңадан торгызу билгесе дөрес түгел.",

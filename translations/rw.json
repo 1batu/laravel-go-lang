@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": ":attribute yatanzwe yagaragaye mumakuru yatangajwe. Nyamuneka hitamo :attribute.",
   "The given data was invalid.": "Amakuru yatanzwe nta gaciro yari afite.",
   "The password is incorrect.": "Ijambobanga ntabwo ari ryo.",
+  "The provided password is incorrect.": "Ijambobanga ntabwo ari ryo.",
   "The selected :attribute is invalid.": "Ibyatoranijwe :attribute ntabwo byemewe.",
   "These credentials do not match our records.": "Ibyangombwa ntabwo bihuye nibyanditswe byacu.",
   "This password reset token is invalid.": "Iri jambo ryibanga risubiramo ikimenyetso nticyemewe.",

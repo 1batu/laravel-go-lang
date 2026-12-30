@@ -7,7 +7,7 @@ Ready-made translations of [Laravel for Go](https://go.laravel.com) framework me
 ## Requirements
 
 - Go 1.27+
-- `go.laravel.com` v0.5
+- `go.laravel.com` v0.7
 
 ## Installation
 
@@ -52,7 +52,7 @@ Run `laravel lang:publish tr` to create or update `lang/tr.json` in your applica
 
 This package translates the framework's validation messages, login and authentication errors, password reset messages, and pagination labels.
 
-Six sentences in the framework's password reset and email verification emails, as well as the `today_or_after`, `today_or_before`, `after_today`, and `before_today` validation rule messages, do not exist in Laravel-Lang and stay in English unless you translate them in your application's `lang/` files.
+Six sentences in the framework's password reset and email verification emails, three authentication messages (`The provided two-factor authentication code was invalid.`, `Too many attempts. Please try again in :seconds seconds.`, and `Your login has expired. Please log in again.`), as well as the `today_or_after`, `today_or_before`, `after_today`, and `before_today` validation rule messages, do not exist in Laravel-Lang and stay in English unless you translate them in your application's `lang/` files.
 
 > **Note:** The framework capitalizes the `:Attribute` placeholder without Turkish casing rules, so a label like `"isim"` becomes `"Isim"`. Write the label already capitalized in `lang/tr.json` to avoid this, for example `"name": "İsim"`.
 

@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "Tha an :attribute a chaidh a thoirt seachad air nochdadh ann an aodion dàta. Feuch an tagh thu :attribute eile.",
   "The given data was invalid.": "Bha an dàta a chaidh a thoirt seachad neo-dhligheach.",
   "The password is incorrect.": "Tha am facal-faire ceàrr.",
+  "The provided password is incorrect.": "Tha am facal-faire ceàrr.",
   "The selected :attribute is invalid.": "Tha an :attribute a chaidh a thaghadh neo-dhligheach.",
   "These credentials do not match our records.": "Chan eil na teisteanasan sin a rèir ar clàran.",
   "This password reset token is invalid.": "Tha an tòcan ath-shuidheachadh facal-faire seo mì-dhligheach.",

@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "Annettu :attribute on ilmestynyt tietovuotoon. Valitse toinen :attribute.",
   "The given data was invalid.": "Annetut tiedot olivat virheellisiä.",
   "The password is incorrect.": "Salasana on väärä.",
+  "The provided password is incorrect.": "Salasana on väärä.",
   "The selected :attribute is invalid.": "Kentän :attribute arvo on virheellinen.",
   "These credentials do not match our records.": "Kirjautuminen epäonnistui.",
   "This password reset token is invalid.": "Resetointitunniste on viallinen.",

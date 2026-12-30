@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "I-:attribute enikeziwe ivele ekuputshuzweni kwedatha. Sicela ukhethe okuhlukile okungu-:attribute.",
   "The given data was invalid.": "Idatha enikeziwe ibingavumelekile.",
   "The password is incorrect.": "Iphasiwedi ayilungile.",
+  "The provided password is incorrect.": "Iphasiwedi ayilungile.",
   "The selected :attribute is invalid.": "Okukhethiwe okungu-:attribute akuvumelekile.",
   "These credentials do not match our records.": "Lezi zifakazo azifani namarekhodi ethu.",
   "This password reset token is invalid.": "Le tokheni yokusetha kabusha iphasiwedi ayivumelekile.",

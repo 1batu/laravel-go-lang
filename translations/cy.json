@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "Mae'r :attribute a roddwyd wedi ymddangos mewn gollyngiad data. Dewiswch :attribute gwahanol.",
   "The given data was invalid.": "Roedd y data a roddwyd yn annilys.",
   "The password is incorrect.": "Mae'r cyfrinair yn anghywir.",
+  "The provided password is incorrect.": "Mae'r cyfrinair yn anghywir.",
   "The selected :attribute is invalid.": "Nid yw :attribute yn ddilys.",
   "These credentials do not match our records.": "Nid yw'r manylion hyn yn cyfateb i'n cofnodion.",
   "This password reset token is invalid.": "Nid yw'r tocyn ail-osod cyfrinair yn ddilys.",

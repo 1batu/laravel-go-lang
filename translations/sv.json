@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "Det angivna :attribute återfinns i läkta källor på internet. Byt :attribute så fort som möjligt.",
   "The given data was invalid.": "De angivna uppgifterna var ogiltiga.",
   "The password is incorrect.": "Lösenordet är felaktigt.",
+  "The provided password is incorrect.": "Lösenordet är fel.",
   "The selected :attribute is invalid.": ":Attribute är ogiltigt.",
   "These credentials do not match our records.": "Dessa uppgifter stämmer inte överens med vårt register.",
   "This password reset token is invalid.": "Koden för lösenordsåterställning är ogiltig.",

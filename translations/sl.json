@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "Podanih :attribute se je pojavilo pri uhajanju podatkov. Prosimo izberite drugih :attribute.",
   "The given data was invalid.": "Podani podatki so bili neveljavni.",
   "The password is incorrect.": "Geslo ni veljavno.",
+  "The provided password is incorrect.": "Geslo ni pravilno.",
   "The selected :attribute is invalid.": "Izbran :attribute je neveljaven.",
   "These credentials do not match our records.": "Ti podatki se ne ujemajo z našimi.",
   "This password reset token is invalid.": "Ponastavitveni žeton je neveljaven.",

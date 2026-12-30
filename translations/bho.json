@@ -136,6 +136,7 @@
   "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "दिहल :attribute डेटा लीक में लउकल बा। कृपया एगो अलग :attribute चुनीं।",
   "The given data was invalid.": "दिहल आंकड़ा अमान्य रहे।",
   "The password is incorrect.": "पासवर्ड गलत बा।",
+  "The provided password is incorrect.": "पासवर्ड गलत बा।",
   "The selected :attribute is invalid.": "चुनल गइल :attribute गो अमान्य बा.",
   "These credentials do not match our records.": "ई क्रेडेंशियल हमनी के रिकार्ड से मेल ना खात बा.",
   "This password reset token is invalid.": "ई पासवर्ड रीसेट टोकन अमान्य बा।",
